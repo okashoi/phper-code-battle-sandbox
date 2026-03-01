@@ -1,0 +1,6 @@
+services:
+  php:
+    build: .
+    volumes:
+      - ./src:/app
+    command: "./run.sh"
